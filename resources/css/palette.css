@@ -1,0 +1,29 @@
+/* Project palette primitives. Theme and component roles reference this source. */
+:root {
+    --ds-canvas-light: #fdfdfc;
+    --ds-text-light: #1b1b18;
+    --ds-canvas-dark: #0a0a0a;
+    --ds-surface-dark: #161615;
+    --ds-text-dark: #ededec;
+    --ds-tone-001: #706f6c;
+    --ds-tone-002: #a1a09a;
+    --ds-tone-003: #e3e3e0;
+    --ds-tone-004: #3e3e3a;
+    --ds-tone-005: #dbdbd7;
+    --ds-tone-006: #f53003;
+    --ds-tone-007: #ff4433;
+    --ds-tone-008: #eeeeec;
+    --ds-tone-009: #1c1c1a;
+    --ds-tone-010: #fff2f2;
+    --ds-tone-011: #1d0002;
+    --ds-tone-012: #f61500;
+    --ds-tone-013: #f3bec7;
+    --ds-tone-014: #4b0600;
+    --ds-tone-015: #f8b803;
+    --ds-tone-016: #391800;
+    --ds-tone-017: #733000;
+    --ds-inset-shadow-23: inset 0px 0px 0px 1px rgba(26, 26, 0, 0.16);
+    --ds-inset-shadow-24: inset 0px 0px 0px 1px #fffaed2d;
+    --ds-inset-shadow-25:
+        0px 0px 1px 0px rgba(0, 0, 0, 0.03), 0px 1px 2px 0px rgba(0, 0, 0, 0.06);
+}

@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './palette.css';
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
@@ -8,4 +9,32 @@
         'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+}
+
+@theme inline {
+    --color-ds-canvas-light: var(--ds-canvas-light);
+    --color-ds-text-light: var(--ds-text-light);
+    --color-ds-canvas-dark: var(--ds-canvas-dark);
+    --color-ds-surface-dark: var(--ds-surface-dark);
+    --color-ds-text-dark: var(--ds-text-dark);
+    --color-ds-tone-001: var(--ds-tone-001);
+    --color-ds-tone-002: var(--ds-tone-002);
+    --color-ds-tone-003: var(--ds-tone-003);
+    --color-ds-tone-004: var(--ds-tone-004);
+    --color-ds-tone-005: var(--ds-tone-005);
+    --color-ds-tone-006: var(--ds-tone-006);
+    --color-ds-tone-007: var(--ds-tone-007);
+    --color-ds-tone-008: var(--ds-tone-008);
+    --color-ds-tone-009: var(--ds-tone-009);
+    --color-ds-tone-010: var(--ds-tone-010);
+    --color-ds-tone-011: var(--ds-tone-011);
+    --color-ds-tone-012: var(--ds-tone-012);
+    --color-ds-tone-013: var(--ds-tone-013);
+    --color-ds-tone-014: var(--ds-tone-014);
+    --color-ds-tone-015: var(--ds-tone-015);
+    --color-ds-tone-016: var(--ds-tone-016);
+    --color-ds-tone-017: var(--ds-tone-017);
+    --shadow-ds-inset-shadow-23: var(--ds-inset-shadow-23);
+    --shadow-ds-inset-shadow-24: var(--ds-inset-shadow-24);
+    --shadow-ds-inset-shadow-25: var(--ds-inset-shadow-25);
 }

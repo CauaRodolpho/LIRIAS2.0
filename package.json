@@ -10,7 +10,8 @@
         "dev": "vp dev",
         "check": "vp check",
         "check:fix": "vp check --fix",
-        "types:check": "tsc --noEmit"
+        "types:check": "tsc --noEmit",
+        "test:design": "node --test scripts/design-system.test.mjs"
     },
     "dependencies": {
         "@inertiajs/react": "^3.0.0",
